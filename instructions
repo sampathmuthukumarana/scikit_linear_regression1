@@ -1,0 +1,4 @@
+to install scikit-learn :visit
+    https://scikit-learn.org/stable/install.html
+
+1. first numpy , pandas and scikit-learn need to be installed.
